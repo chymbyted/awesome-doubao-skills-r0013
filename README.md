@@ -18,8 +18,8 @@ Internal communications writing skill: 3P updates, newsletters, FAQ answers, sta
 
 ## supplier-review-kit
 
-供应商准入评审材料整理助手：读取供应商申报材料，按使用单位评审办法核对硬性条件与评分项，生成评审汇总表并配合台账工具回填结论。
+供应商准入评审材料整理助手：按使用单位评审办法核对硬性条件与评分项，生成评审汇总表并回填台账。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0013-p113)
+[Skill 仓库](https://github.com/chymbyted/skill-r0013-p120)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0013-p113/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0013-p120/releases/latest/download/skill.zip)

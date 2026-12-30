@@ -23,3 +23,11 @@ Internal communications writing skill: 3P updates, newsletters, FAQ answers, sta
 [Skill 仓库](https://github.com/chymbyted/skill-r0013-p134)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0013-p134/releases/latest/download/skill.zip)
+
+## claim-review-kit
+
+企业补充医疗保险理赔材料初审：按使用单位审核口径核对理赔申请材料并给出结论与赔付金额。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0013-p139)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0013-p139/releases/latest/download/skill.zip)

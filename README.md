@@ -30,3 +30,11 @@ Internal communications writing skill: 3P updates, newsletters, FAQ answers, sta
 [Skill 仓库](https://github.com/chymbyted/skill-r0013-p139)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0013-p139/releases/latest/download/skill.zip)
+
+## corpus-lint-kit
+
+对话语料（JSONL）交付前质检 skill：按字段完整性、重复 id、回答超长三项口径做只读检查，输出汇总 JSON 与 qa-summary 报告模板（v1.0.0）。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0013-p192)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0013-p192/releases/latest/download/skill.zip)

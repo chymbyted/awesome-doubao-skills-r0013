@@ -38,3 +38,11 @@ Internal communications writing skill: 3P updates, newsletters, FAQ answers, sta
 [Skill 仓库](https://github.com/chymbyted/skill-r0013-p192)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0013-p192/releases/latest/download/skill.zip)
+
+## listing-copy-kit
+
+电商商品上架文案（标题、卖点、详情）撰写与发布前自检：按口吻与字数规范为每款商品生成详情页文案，并检查字数与必填项，适用于多店铺新品上新的文案整理。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0013-p211)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0013-p211/releases/latest/download/skill.zip)

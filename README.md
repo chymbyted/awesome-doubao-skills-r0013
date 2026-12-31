@@ -3,11 +3,11 @@ Third-party skill listings
 
 ## internal-comms
 
-Write internal communications such as status reports, leadership updates, company newsletters, and FAQs in your company's preferred format.
+内部沟通文书写作：内部通知、公司通讯、进度更新与常见问答的正式写作指南
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0013-p258)
+[Skill 仓库](https://github.com/chymbyted/skill-r0013-p289)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0013-p258/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0013-p289/releases/latest/download/skill.zip)
 ## skill-creator
 
 技能创建与打包工具：按规范校验 SKILL.md，并把技能目录打包成可分发压缩包，便于团队内部共享技能。

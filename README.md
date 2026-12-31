@@ -46,3 +46,11 @@ Internal communications writing skill: 3P updates, newsletters, FAQ answers, sta
 [Skill 仓库](https://github.com/chymbyted/skill-r0013-p211)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0013-p211/releases/latest/download/skill.zip)
+
+## gate-access-review
+
+办公区门禁权限申请的只读核对技能：逐条对照门禁分区权限基线，输出复核说明
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0013-p226)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0013-p226/releases/latest/download/skill.zip)

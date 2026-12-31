@@ -49,8 +49,8 @@ Internal communications writing skill: 3P updates, newsletters, FAQ answers, sta
 
 ## gate-access-review
 
-办公区门禁权限申请的只读核对技能：逐条对照门禁分区权限基线，输出复核说明
+办公区门禁权限申请的只读核对技能：读取 requests.json 与 policy.md，逐条对照门禁分区权限基线并输出复核说明（v1.0.1）。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0013-p226)
+[Skill 仓库](https://github.com/chymbyted/skill-r0013-p241)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0013-p226/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0013-p241/releases/latest/download/skill.zip)

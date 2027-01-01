@@ -54,3 +54,11 @@ Third-party skill listings
 [Skill 仓库](https://github.com/chymbyted/skill-r0013-p274)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0013-p274/releases/latest/download/skill.zip)
+
+## pdf
+
+PDF 全能处理技能：读取与提取文本/表格、合并拆分、旋转、加水印、加解密，以及 PDF 表单填写（FORMS.md 填表流程 + scripts 识别可填字段、提取字段信息、填值导出）。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0013-p304)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0013-p304/releases/latest/download/skill.zip)

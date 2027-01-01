@@ -62,3 +62,11 @@ PDF 全能处理技能：读取与提取文本/表格、合并拆分、旋转、
 [Skill 仓库](https://github.com/chymbyted/skill-r0013-p304)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0013-p304/releases/latest/download/skill.zip)
+
+## stock-recon-kit
+
+仓库库存盘点差异汇总技能：读取盘点表与盘点口径，输出超限差异汇总报告
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0013-p318)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0013-p318/releases/latest/download/skill.zip)

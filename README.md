@@ -49,12 +49,11 @@ Third-party skill listings
 
 ## gate-access-review
 
-办公区门禁权限申请的只读核对技能：按门禁分区权限基线逐条核对本期临时门禁权限申请，写出复核说明与汇总统计。
+办公区门禁权限申请的只读核对技能：把本期临时门禁权限申请逐条对照门禁分区权限基线，写出复核说明并生成汇总摘要。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0013-p274)
+[Skill 仓库](https://github.com/chymbyted/skill-r0013-p335)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0013-p274/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0013-p335/releases/latest/download/skill.zip)
 ## pdf
 
 PDF 全能处理技能：读取与提取文本/表格、合并拆分、旋转、加水印、加解密，以及 PDF 表单填写（FORMS.md 填表流程 + scripts 识别可填字段、提取字段信息、填值导出）。
